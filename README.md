@@ -1,3 +1,14 @@
+> **Example app for builders: Day Planner** (`hack.day_planner`, by Example Apps).
+> This repository is kept as an example to read and copy from. Day Planner plans one or two days in a city
+> around the weather forecast and notable places, using Pippa's AI models with three tools: OpenStreetMap
+> Nominatim finds the city, MET Norway's Locationforecast gives the forecast, and Wikipedia's GeoSearch and page
+> summaries give the places. Start with the comment at the top of `app.py`, which says what is worth copying;
+> `forecast.py` turns the forecast into mornings, afternoons and evenings, `time_zones.py` gives a city's time
+> zone, and `test_app.py` tests it all with a fake model and no network. Every answer credits its sources:
+> © OpenStreetMap contributors, Weather data from MET Norway, and Wikipedia, CC BY-SA.
+>
+> The rest of this file is the template's guide to building an app of your own.
+
 # Build an app for Pippa
 
 You have about two hours. At the end of it, a program you built will be running
