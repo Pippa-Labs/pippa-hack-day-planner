@@ -1,5 +1,5 @@
-> **Example app for builders: Day Planner** (`hack.day_planner`, by Example Apps).
-> This repository is kept as an example to read and copy from. Day Planner plans one or two days in a city
+> **Day Planner** (`hack.day_planner`, by Orbit Lab).
+> Day Planner plans one or two days in a city
 > around the weather forecast and notable places, using Pippa's AI models with three tools: OpenStreetMap
 > Nominatim finds the city, MET Norway's Locationforecast gives the forecast, and Wikipedia's GeoSearch and page
 > summaries give the places. Start with the comment at the top of `app.py`, which says what is worth copying;

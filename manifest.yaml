@@ -11,21 +11,21 @@ manifest_version: 1
 # Every app keeps nothing between calls. Not a choice: the only value allowed.
 persistence: none
 
-# The public author name, shown as "by Example Apps" with the app. A pseudonym.
-app_author_name: "Example Apps"
+# The public author name, shown as "by Orbit Lab" with the app. A pseudonym.
+app_author_name: "Orbit Lab"
 
 app:
   # hack. + the repository name without "pippa-hack-", hyphens as underscores.
   id: hack.day_planner
   name: Day Planner
-  version: 0.1.0
+  version: 0.1.1
   # Written for someone deciding whether to install it: what it does, and
-  # where it sends what. "Example app:" marks it as an example. Pippa's app
+  # where it sends what. Pippa's app
   # chooser reads only about the first 110 characters, so both promises, the
   # forecast and the places, come before that. Never the word "by" here: the
   # badge Pippa shows is split on it.
   summary: >-
-    Example app: plans one or two days in a city around its weather forecast
+    Plans one or two days in a city around its weather forecast
     and notable places, from morning to evening. It sends the city's name to
     OpenStreetMap, the city's position to MET Norway and Wikipedia, and your
     request to Pippa's AI models.

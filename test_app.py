@@ -249,7 +249,7 @@ def test_the_manifest_is_valid():
     planner = App()
     manifest = planner.manifest
     assert manifest.app_id == "hack.day_planner"
-    assert manifest.summary.startswith("Example app:")
+    assert manifest.summary.startswith("Plans one or two days")
     assert [o.id for o in manifest.outcomes] == ["day.plan"]
     assert manifest.model_ids == ("pippa.small", "pippa.reason")
     assert (manifest.inference.max_steps, manifest.inference.max_tool_calls, manifest.inference.max_seconds) == (
